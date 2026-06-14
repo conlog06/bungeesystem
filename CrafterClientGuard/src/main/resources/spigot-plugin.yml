@@ -1,0 +1,14 @@
+name: CrafterClientGuardSpigot
+version: 1.0.0
+main: de.crafterteam.crafterclientguard.spigot.CrafterClientGuardSpigot
+api-version: "1.21"
+author: CrafterTeam
+description: Anti-Hack Engine für Paper 1.21
+
+permissions:
+  crafterteam.clientguard.admin:
+    description: Admin-Zugriff auf ClientGuard
+    default: op
+  crafterteam.clientguard.bypass:
+    description: Bypass für Anti-Hack Checks
+    default: op

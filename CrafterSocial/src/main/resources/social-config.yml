@@ -1,0 +1,15 @@
+database:
+  mysql: false
+  host: "localhost"
+  port: 3306
+  database: "crafterteam"
+  username: "root"
+  password: ""
+
+party:
+  max-size: 16
+
+friends:
+  max-friends: 100
+  notify-on-join: true
+  notify-on-leave: true

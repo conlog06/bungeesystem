@@ -1,0 +1,17 @@
+name: CrafterBridge
+version: 1.0.0
+main: de.crafterteam.crafterbridge.bungee.CrafterBridgeBungee
+author: CrafterTeam
+description: BungeeCord Bridge Plugin for CrafterTeam Network
+
+commands:
+  dc:
+    description: Discord link
+  discord:
+    description: Discord link alias
+  lobby:
+    description: Teleport to lobby
+  hub:
+    description: Teleport to lobby alias
+  server:
+    description: Show server list

@@ -1,0 +1,19 @@
+name: CrafterSocial
+version: 1.0.0
+main: de.crafterteam.craftersocial.bungee.CrafterSocialBungee
+author: CrafterTeam
+description: Friends, Clan & Party System for CrafterTeam Network
+
+commands:
+  friend:
+    description: Freunde verwalten
+    aliases: [f, freund]
+  clan:
+    description: Clan verwalten
+    aliases: [c]
+  party:
+    description: Party verwalten
+    aliases: [p]
+  msg:
+    description: Private Nachricht
+    aliases: [m, pm, tell]

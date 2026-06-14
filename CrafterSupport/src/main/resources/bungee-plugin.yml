@@ -1,0 +1,10 @@
+name: CrafterSupport
+version: 1.0.0
+main: de.crafterteam.craftersupport.bungee.CrafterSupportBungee
+author: CrafterTeam
+description: Report & Support System für CrafterTeam
+
+commands:
+  report:
+    description: Spieler melden
+    aliases: [melden]

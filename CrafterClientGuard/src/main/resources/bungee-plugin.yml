@@ -1,0 +1,11 @@
+name: CrafterClientGuard
+version: 1.0.0
+main: de.crafterteam.crafterclientguard.bungee.CrafterClientGuardBungee
+author: CrafterTeam
+description: Client-Erkennung und Mod-Check für CrafterTeam BungeeCord
+
+commands:
+  clientcheck:
+    description: Client-Informationen eines Spielers anzeigen
+    aliases: [cc, modcheck]
+    permission: crafterteam.clientguard.admin

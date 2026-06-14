@@ -1,0 +1,24 @@
+admin-permission: "crafterteam.clientguard.admin"
+auto-kick-illegal-mods: false  # true = automatisch kicken bei illegalen Mods
+
+# Addons/Mods, die auf allen Servern deaktiviert werden sollen
+blocked-labymod-addons:
+  - "reach"
+  - "killaura"
+  - "bspeedometer"  # kann ggf. entfernt werden
+
+blocked-badlion-mods:
+  - "killaura"
+  - "reach"
+
+blocked-lunar-mods:
+  - "killaura"
+
+# Serverbezogene Blocklisten
+server-blocked-mods:
+  bedwars:
+    - "autoclicker"
+    - "scaffold"
+    - "fastbridge"
+  blockparty:
+    - "xray"

@@ -1,0 +1,30 @@
+lobby-server: "lobby"
+discord-link: "https://discord.gg/crafterteam"
+restart-timeout-seconds: 120
+
+# Displayed in /server list
+public-servers:
+  - lobby
+  - bedwars
+  - blockparty
+  - skyblock
+  - survival
+
+# Display names for /server list
+server-display-names:
+  lobby: "Lobby"
+  bedwars: "BedWars"
+  blockparty: "BlockParty"
+  skyblock: "SkyBlock"
+  survival: "Survival"
+
+# Aliases: /server bw → connects to "bedwars"
+server-aliases:
+  bw: bedwars
+  bp: blockparty
+  sb: skyblock
+  sv: survival
+
+messages:
+  sent-to-lobby: "&aDer Server &e{server} &awird neu gestartet — du wurdest zur Lobby geschickt."
+  server-restarting: "&cDieser Server wird gerade neu gestartet. Bitte versuche es in Kürze erneut."

@@ -1,0 +1,56 @@
+checks:
+  KillAura:
+    enabled: true
+    max-angle: 70.0        # Grad – Angriff außerhalb dieses Winkels = Flag
+    max-cps: 20            # Klicks pro Sekunde
+    notify-vl: 5
+    kick-vl: 20
+    ban-vl: 50
+
+  Reach:
+    enabled: true
+    max-distance: 3.5      # Blöcke
+    notify-vl: 3
+    kick-vl: 15
+    ban-vl: 40
+
+  Velocity:
+    enabled: true
+    min-knockback-y: 0.2
+    notify-vl: 5
+    kick-vl: 20
+    ban-vl: 60
+
+  Fly:
+    enabled: true
+    max-air-ticks: 20      # Ticks in der Luft ohne Grund
+    notify-vl: 3
+    kick-vl: 10
+    ban-vl: 30
+
+  Speed:
+    enabled: true
+    notify-vl: 5
+    kick-vl: 20
+    ban-vl: 50
+
+  Scaffold:
+    enabled: true
+    max-bps: 8             # Blöcke pro Sekunde
+    notify-vl: 3
+    kick-vl: 12
+    ban-vl: 35
+
+  AutoClicker:
+    enabled: true
+    max-cps: 18
+    min-stddev-ms: 5.0     # ms Standardabweichung; tiefer = Bot-Verdacht
+    notify-vl: 5
+    kick-vl: 20
+    ban-vl: 50
+
+  NoFall:
+    enabled: true
+    notify-vl: 3
+    kick-vl: 10
+    ban-vl: 30

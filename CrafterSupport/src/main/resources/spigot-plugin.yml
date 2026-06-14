@@ -1,0 +1,23 @@
+name: CrafterSupportSpigot
+version: 1.0.0
+main: de.crafterteam.craftersupport.spigot.CrafterSupportSpigot
+api-version: "1.21"
+author: CrafterTeam
+description: Report GUI für Spigot-Server
+
+commands:
+  report:
+    description: Spieler melden
+    usage: /report <Spieler>
+  melden:
+    description: Spieler melden
+    usage: /melden <Spieler>
+  reports:
+    description: Admin Report-Übersicht
+    usage: /reports
+    permission: crafterteam.support.admin
+
+permissions:
+  crafterteam.support.admin:
+    description: Support Admin
+    default: op

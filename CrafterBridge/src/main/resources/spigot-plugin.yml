@@ -1,0 +1,17 @@
+name: CrafterBridgeSpigot
+version: 1.0.0
+main: de.crafterteam.crafterbridge.spigot.CrafterBridgeSpigot
+api-version: "1.21"
+author: CrafterTeam
+description: Spigot-side bridge plugin for CrafterTeam BungeeCord network
+
+commands:
+  lobby:
+    description: Zur Lobby
+    usage: /lobby
+  hub:
+    description: Zur Lobby
+    usage: /hub
+  server:
+    description: Server wechseln
+    usage: /server <name>

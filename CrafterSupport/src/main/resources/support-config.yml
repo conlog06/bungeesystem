@@ -1,0 +1,13 @@
+admin-permission: "crafterteam.support.admin"
+report-cooldown-seconds: 60
+
+report-reasons:
+  - "Hacks / Cheats"
+  - "Chat-Beleidigung"
+  - "Spam"
+  - "Teamgriefing"
+  - "Bug-Ausnutzung"
+  - "Werbung"
+  - "Belästigung"
+  - "Unangemessener Name"
+  - "Sonstiges"
